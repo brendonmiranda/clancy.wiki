@@ -6,4 +6,4 @@ To be able to set the code and the bot up in your local environment, you first n
 
 3. [[Set up Discord App]]
 
-4. [[Set up Clancy]]
+4. [[Set up Clancy Code]]
