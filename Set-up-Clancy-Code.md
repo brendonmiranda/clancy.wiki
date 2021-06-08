@@ -11,7 +11,7 @@
 
 |application.properties variables|Values / Where you can find the value|Description|
 |--------------------------------|--------------------------------------|-----------|
-|OWNER|[[Set up owner id👤]]|-|
+|OWNER|[[Set up owner id]]|-|
 |TOKEN|[[Set up Discord App]]| In [[Set up Discord App]] there is no need to repeat all the steps. Just look for the step where you get the token from the [discord developer portal](https://www.discord.com/developers). |
 |PREFIX|!| The prefix you'll use to give commands to the bot on your Discord server. Choose according to your preference.|
 |INACTIVE_THRESHOLD|3600000|Represents how long in milliseconds the bot can stay there without play anything to be considered inactive (3600000 = 1h). Choose according to your preference.|
