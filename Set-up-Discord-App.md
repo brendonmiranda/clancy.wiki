@@ -1,4 +1,4 @@
-# Create a discord app and set a bot
+# Create a discord application
 
 📌 Sign in on [discord.com/developers](https://discord.com/developers)
 
