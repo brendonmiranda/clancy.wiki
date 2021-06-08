@@ -1,3 +1,5 @@
+# Create a discord app and set a bot
+
 📌 Sign in on [discord.com/developers](https://discord.com/developers)
 
 📌 Log in and create a new application
