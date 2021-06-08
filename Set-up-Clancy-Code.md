@@ -40,6 +40,6 @@
 
       `java -jar build/libs/clancy-1.3.0.jar`
 
-If everything was fine you should see the logs indicating that the project is up. The bot should be online on your Discord server ready to use 🎉. Now, take a look in [[Command List 🤖]] to learn the commands to use the bot.
+If everything was fine you should see the logs indicating that the project is up. The bot should be online on your Discord server ready to use 🎉. Now, take a look in [[Command List]] to learn the commands to use the bot.
 
 ![logs](https://i.imgur.com/xS1fXWA.png)
