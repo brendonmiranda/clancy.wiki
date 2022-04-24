@@ -40,7 +40,7 @@
 
 2. Now you've built the project run the following:
 
-      `java -jar build/libs/clancy-1.3.0.jar`
+      `java -jar build/libs/clancy-2.0.1.jar`
 
 If everything was fine you should see the logs indicating that the project is up. The bot should be online on your Discord server ready to use 🎉. Now, take a look in [[Command List]] to learn the commands to use the bot.
 
