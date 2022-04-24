@@ -1,29 +1,29 @@
 ### This is the list of commands you can do to use the bot
 
-_(prefix)_**join**
+**/join**
 
       call the bot to the voice channel. This is the first command you need to do.
 
-_(prefix)_**play**
+**/play**
 
       list a couple of songs to be played ⏯
 
-_(prefix)_**pause**
+**/pause**
 
       pause the current song ⏸
 
-_(prefix)_**stop**
+**/stop**
 
       remove the bot from the channel ⏹
 
-_(prefix)_**resume**
+**/resume**
 
       resume the current song ⏯
 
-_(prefix)_**skip**
+**/skip**
 
       skip the current song ⏭
 
-_(prefix)_**now**
+**/now**
 
       show what is playing at the moment
